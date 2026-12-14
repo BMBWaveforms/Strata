@@ -1,0 +1,13 @@
+.build/
+*.app/
+.DS_Store
+
+# Local artwork, screen captures and exported movies
+/产品影片/
+/*.png
+/*.jpg
+/*.mp4
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
